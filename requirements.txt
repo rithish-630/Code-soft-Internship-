@@ -1,0 +1,2 @@
+# No external pip dependencies required.
+# Requires Python 3.8+ and Tkinter (stdlib).
